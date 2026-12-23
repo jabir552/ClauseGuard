@@ -68,3 +68,7 @@ ClauseGuard/
 ├── requirements.txt
 └── manage.py
 ```
+
+```
+*Build with Django, BeautifulSoup4, Requests, and Bootstrap 5.
+```
