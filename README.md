@@ -1,4 +1,6 @@
+
 # ClauseGuard — A2P 10DLC Privacy Policy & Terms of Service Compliance Checker
+
 
 An automated compliance inspection web application built with **Python 3**, **Django**, **BeautifulSoup4**, **Requests**, and **Bootstrap 5**.
 
@@ -72,3 +74,7 @@ ClauseGuard/
 ```
 *Build with Django, BeautifulSoup4, Requests, and Bootstrap 5.
 ```
+
+
+## Contributing
+Open a Pull Request from a feature branch or fork to propose changes.
