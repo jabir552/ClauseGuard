@@ -72,3 +72,6 @@ ClauseGuard/
 ```
 *Build with Django, BeautifulSoup4, Requests, and Bootstrap 5.
 ```
+
+## Contributing
+Open a Pull Request from a feature branch or fork to propose changes.
